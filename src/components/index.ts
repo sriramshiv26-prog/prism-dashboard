@@ -6,3 +6,8 @@ export { GeoMap } from './GeoMap';
 export { BarChart } from './BarChart';
 export { Dashboard } from './Dashboard';
 export { DashboardPage } from './DashboardPage';
+export { Header } from './dashboard/Header';
+export { DataProfileCards } from './dashboard/DataProfileCards';
+export { Button } from './dashboard/Button';
+export { Sidebar } from './dashboard/Sidebar';
+export { DashboardLayout } from './dashboard/DashboardLayout';
