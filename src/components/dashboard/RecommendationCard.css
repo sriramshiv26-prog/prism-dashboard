@@ -1,0 +1,109 @@
+.recommendation-container {
+  background: linear-gradient(135deg, var(--color-bg-secondary), var(--color-bg-tertiary));
+  border: 2px solid var(--color-accent-primary);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 32px 0;
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.2);
+  transition: all 0.3s ease;
+}
+
+.recommendation-container:hover {
+  box-shadow: 0 0 60px rgba(59, 130, 246, 0.3);
+  border-color: var(--color-accent-secondary);
+}
+
+.recommendation-header {
+  background: var(--gradient-primary);
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.recommendation-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.1), transparent);
+  pointer-events: none;
+}
+
+.recommendation-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.confidence-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.05em;
+}
+
+.recommendation-body {
+  padding: 32px;
+}
+
+.primary-recommendation {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  background: var(--color-bg-primary);
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  transition: all 0.3s ease;
+}
+
+.primary-recommendation:hover {
+  border-color: var(--color-accent-primary);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.1);
+}
+
+.recommendation-icon {
+  font-size: 48px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 12px rgba(59, 130, 246, 0.3));
+}
+
+.recommendation-info {
+  flex: 1;
+}
+
+.recommendation-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.visualization-name {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-accent-secondary);
+  margin: 0 0 12px 0;
+  letter-spacing: -0.02em;
+}
+
+.reasoning {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.6;
+}
