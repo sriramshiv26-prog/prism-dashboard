@@ -11,3 +11,6 @@ export { DataProfileCards } from './dashboard/DataProfileCards';
 export { Button } from './dashboard/Button';
 export { Sidebar } from './dashboard/Sidebar';
 export { DashboardLayout } from './dashboard/DashboardLayout';
+export { RecommendationCard } from './dashboard/RecommendationCard';
+export { ExplainabilityPanel } from './dashboard/ExplainabilityPanel';
+export { VisualizationGrid } from './dashboard/VisualizationGrid';
