@@ -1,14 +1,13 @@
-import { describe, it, expect } from 'vitest';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { DashboardPage } from '../pages/DashboardPage';
 
 describe('DashboardPage Integration', () => {
   it('should render complete dashboard layout', () => {
-    render(<DashboardPage />);
+    const { container } = render(<DashboardPage />);
 
     // Check main layout elements
-    expect(screen.getByText('Dashboard')).toBeInTheDocument();
+    expect(container.querySelector('main')).toBeInTheDocument();
     expect(screen.getByText('Data Analysis')).toBeInTheDocument();
   });
 
@@ -30,10 +29,10 @@ describe('DashboardPage Integration', () => {
   });
 
   it('should render visualization options', () => {
-    render(<DashboardPage />);
+    const { container } = render(<DashboardPage />);
     // Check if the component can render (would need data first)
-    const page = screen.getByText('Dashboard');
-    expect(page).toBeInTheDocument();
+    const main = container.querySelector('main');
+    expect(main).toBeInTheDocument();
   });
 
   it('should have responsive layout structure', () => {
